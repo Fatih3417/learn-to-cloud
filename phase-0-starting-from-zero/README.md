@@ -2,7 +2,7 @@
 # Phase 0 – Starting from Zero
 
 ## Topics
-- [* ] Prepare to Learn
+- [*] Prepare to Learn
 - [ ] What is Linux
 - [ ] What is Computer Networking
 - [ ] What is Computer Programming
