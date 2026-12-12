@@ -5,7 +5,7 @@
 - [*] Prepare to Learn
 - [*] What is Linux
 - [*] What is Computer Networking
-- [ ] What is Computer Programming
+- [*] What is Computer Programming
 - [ ] What is Cloud Computing
 - [ ] What is DevOps
 - [ ] What is a Cloud Engineer
