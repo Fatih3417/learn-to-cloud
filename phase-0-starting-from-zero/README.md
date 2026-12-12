@@ -14,6 +14,6 @@
 
 ## Hands-on Project
 - [*] Create GitHub Profile README
-- [ ] Submit verification
+- [*] Submit verification
 
 ## Lessons Learned
