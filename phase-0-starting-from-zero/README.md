@@ -13,7 +13,7 @@
 ## Key Takeaways
 
 ## Hands-on Project
-- [ ] Create GitHub Profile README
+- [*] Create GitHub Profile README
 - [ ] Submit verification
 
 ## Lessons Learned
