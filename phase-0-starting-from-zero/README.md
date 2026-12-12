@@ -8,7 +8,7 @@
 - [*] What is Computer Programming
 - [*] What is Cloud Computing
 - [*] What is DevOps
-- [ ] What is a Cloud Engineer
+- [*] What is a Cloud Engineer
 
 ## Key Takeaways
 
