@@ -3,7 +3,7 @@
 
 ## Topics
 - [*] Prepare to Learn
-- [ ] What is Linux
+- [*] What is Linux
 - [ ] What is Computer Networking
 - [ ] What is Computer Programming
 - [ ] What is Cloud Computing
